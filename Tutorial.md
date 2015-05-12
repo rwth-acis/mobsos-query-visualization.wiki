@@ -83,7 +83,6 @@ Thanks for using MobSOS QV! Only with your help we can improve MobSOS QV in futu
 There are several ways for you to help us:
 
 * Participate in our survey (MobSOS Surveys)
-TODO: setup survey for MobSOS QV; select instrument (DR)
+TODO: setup survey for MobSOS QV; select instrument
 * Share your feature ideas (Requirements Bazaar)
-TODO: link to ReqBaz? Seems to not work currently. Issue filed.
 
