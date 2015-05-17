@@ -114,9 +114,6 @@ SELECT distinct(date(time)) as 'Date' , sum(request_length) as 'Data sent' FROM 
 
 Since we converted the `time` field to a date, we can choose all available visualization types here, including the Timeline Chart.
 
-### Managing Databases, Queries & Filters
-* Add/remove own queries
-
 ## What do you think?
 
 Thanks for using MobSOS QV! Only with your help we can improve MobSOS QV in future.
