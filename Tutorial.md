@@ -29,6 +29,10 @@ First, we'll get an overview of this data set in tabular form.
 To work with other data, you can add databases. To do this, click on "Manage Databases" and fill in the database credentials. The Database Key you choose will be the name for this database connection in the interface. Click Add Database and return to the main screen.
 In the same view you can also delete database connections you no longer need.
 
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_db_add.gif"/>
+</p>
+
 ### 3. Getting an Overview of a Data Set
 
 In this section you will learn how to explore this data set and author your first query visualization.
@@ -40,12 +44,17 @@ This is the most generic visualization type which is applicable to any query res
 2. Click the _Visualize_ button.
 3. Check the tables that appeared in the _Visualization_/_Preview_ tab.
 
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_showtables.gif"/>
+</p>
+
 Once you know which tables are available, you can explore their particular attributes.
 The following steps illustrate this on the example of table `payments`.
 
 1. Enter `describe payments` in the _Query Statement_ field.
 2. Click the _Visualize_ button.
 3. Check the list of attributes shown in the _Visualization_ tab.
+
 
 __IMPORTANT__:Notice that the `show tables` and `describe <table>` statements are specific for MySQL.
 However, other supported DBMS like IBM DB2, Oracle DB or Derby provide own statements for the same purpose.
