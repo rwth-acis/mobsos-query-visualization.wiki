@@ -55,6 +55,9 @@ The following steps illustrate this on the example of table `payments`.
 2. Click the _Visualize_ button.
 3. Check the list of attributes shown in the _Visualization_ tab.
 
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_describeP.gif"/>
+</p>
 
 __IMPORTANT__:Notice that the `show tables` and `describe <table>` statements are specific for MySQL.
 However, other supported DBMS like IBM DB2, Oracle DB or Derby provide own statements for the same purpose.
@@ -83,6 +86,10 @@ select customerNumber as "Customer", sum(amount) as "Total Payments" from paymen
 3. Select visualization type `Google Bar Chart` from the _Visualization Type_ dropdown. 
 4. Click the _Visualize_ button
 
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_top10.gif"/>
+</p>
+
 Congratulations! You authored your first query visualization. Now inspect the result in the _Visualization_ tab. You can later return to this query visualization by selecting it from the _Stored Queries_ dropdown at the very top of the user interface.
 
 To see which kind of data is compatible with which visualizations you can click the _Help_ link at the top and look at the section "(6) Selecting an Output Format". In general the _Google Table_ can display any result, while all other types require all but the first column to be numbers. Additionally the _Timeline Chart_ requires the first column to be a date and the _Pie Chart_ can't handle results with more than 2 columns.
@@ -104,6 +111,10 @@ SELECT distinct customerNumber as "Customer" FROM payments;
 3. Change the visualization type back to table
 4. Click the _Visualize_ button
 
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_filter1.gif"/>
+</p>
+
 You should now have a table with all user ids in the _Preview_ tab.
 Now we are going to turn this query into a filter.
 
@@ -111,6 +122,10 @@ Now we are going to turn this query into a filter.
 2. Click on the "Convert to filter" button
 3. You should be on the filter managemant screen now with all data from the query already filled in.
 4. Click on _Add Filter_ to add the filter
+
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_filter2.gif"/>
+</p>
 
 In the same view you can also delete filters you no longer need.
 Now go back to the main view and expand the _+Filter_ section.
@@ -125,6 +140,10 @@ SELECT * FROM classicmodels.orders WHERE customerNumber = $Customers$;
 ```
 3. Select a user id in the filter dropdown menu.
 4. Click the _Visualize_ button
+
+<p align="center">
+  <img src="http://dbis.rwth-aachen.de/las2peer/qv-service/images/qv_filter3.gif"/>
+</p>
 
 You now know how to author Visualizations with the Query Visualization Service!
 
