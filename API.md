@@ -1,7 +1,7 @@
 A list of useful API calls. 
 
-### Visualize
-
+## Visualize
+### Query with parameters
 ```
 POST query/{key}/visualize
 ```
@@ -19,7 +19,7 @@ Consumes
 
 Stored query
 ```
-SELECT remarks FROM MESSAGE WHERE id=$$MSGID$$
+SELECT remarks FROM MESSAGE WHERE id=$$MSGID$$;
 ```
 Request
 ```
@@ -49,4 +49,15 @@ Content-Length: 81
 	]
 ]
 ```
+### Simple query without any parameters
+```
+GET query/{key}/visualize
+```
+Parameters
+
+| Type	        |	Name	        |	Description	        |	Schema  |
+| ------------- |:---------------------:|:-----------------------------:|:-------------:| 
+| Path          | key <br/> _required_                  | Key of the query              |  String       |
+
+
 
